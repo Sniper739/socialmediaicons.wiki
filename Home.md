@@ -16,11 +16,11 @@ And it's ready to use, now you can use a normal `sass --watch` command and the S
 Now you can add the icons to your HTML file using this lines in the place you want to put the buttons
 
 
-`<div id="iconsdiv">
-    <button class="buttonsocialmedia"><i id="twitter-icn" class="fab fa-twitter"></i></button>
-    <button class="buttonsocialmedia"><i id="instagram-icn" class="fab fa-instagram"></i></button>
-    <button class="buttonsocialmedia"><i id="linkedin-icn" class="fab fa-linkedin"></i></button>
-    <button class="buttonsocialmedia"><i id="facebook-icn" class="fab fa-facebook"></i></button>
-</div>`
+  <div id="iconsdiv">
+     <button class="buttonsocialmedia"><i id="twitter-icn" class="fab fa-twitter"></i></button>
+     <button class="buttonsocialmedia"><i id="instagram-icn" class="fab fa-instagram"></i></button>
+     <button class="buttonsocialmedia"><i id="linkedin-icn" class="fab fa-linkedin"></i></button>
+     <button class="buttonsocialmedia"><i id="facebook-icn" class="fab fa-facebook"></i></button>
+  </div>
 
 
